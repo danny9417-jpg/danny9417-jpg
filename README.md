@@ -1,47 +1,50 @@
 # Daniel A. Cruz Romero
+**Data Analytics & Machine Learning | Agentic AI & LLMs | Behavioral-Science Foundation**
 
-**Clinical Research & Data Analytics | Pharmacovigilance | Python Developer**
+I build and ship working software by **orchestrating AI** — directing agentic tools like Claude, Claude Code, Cowork, and OpenClaw to design, build, debug, and release real projects. I pair that with a behavioral-science foundation (psychology + pharmacovigilance research) and a growing data/ML toolkit. I run local LLMs with Ollama on my own Linux workstation and design the multi-model workflows that make them productive — with a human in the loop at every step.
 
-Bilingual (English/Spanish) professional transitioning into pharma and data analytics, with a foundation in psychology research, pharmacovigilance, and hands-on experience building Python tools for the local AI community. Currently pursuing Data Analytics and Database certifications, with a Machine Learning certificate already in hand.
+Bilingual English/Spanish, dual U.S./El Salvador citizen, currently learning German. Open to data, ML, and AI roles across industries.
 
 ---
 
 ## 🔧 What I'm Working On
-
-- Building Python tools for local LLM workflows on Linux
-- Developing data analytics skills for the pharmaceutical industry
+- Shipping projects by orchestrating agentic AI (Claude, Claude Code, OpenClaw) on Linux
+- Running local LLMs with Ollama and designing multi-model agentic workflows
+- Deepening my data analytics & ML toolkit (Python, SQL, PyTorch)
 - Learning German (targeting A2 certification by end of 2026)
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+### [Project FORGE](https://github.com/danny9417-jpg/ProjectFORGE)
+An AlphaZero-style reinforcement-learning agent that teaches itself Connect Four through self-play. I directed agentic AI tooling (OpenClaw + Claude) to build it in **PyTorch** — making the architecture calls, running ~100 self-play training cycles on an RTX 5090, and diagnosing a silent CUDA-to-CPU fallback by working through the logs. **After 7,500 self-play games: a 100% win rate vs. random play and 89% vs. a heuristic opponent.** Includes a custom GUI for inspecting how the network's strategy evolves across training.
 
 ### [VRAM Fit Tester](https://github.com/danny9417-jpg/vram-fit-tester)
-A Python/Tkinter desktop app that tests which Ollama models fit entirely in your GPU's VRAM. Features real-time monitoring, color-coded results, and PDF report generation. Built for the local AI community running NVIDIA GPUs on Linux.
+A Python/Tkinter desktop app that tests which Ollama models fit entirely in your GPU's VRAM. Features real-time monitoring, color-coded results, and PDF report generation. Built end-to-end with agentic AI and released to GitHub from a Linux/Ubuntu environment — I ran the full release process: repo, README, version control, and publishing.
 
 ## 🎓 Education
-
-- **Certification in Pharmacovigilance** — Loyola University of Chicago
+- **Graduate Certificate in Pharmacovigilance** — Loyola University Chicago
 - **B.A. in Psychology** — Emory University
 
 ## 📜 Certifications
-
 | Certificate | Source | Status |
 |---|---|---|
 | Python Programming Proficiency | College of DuPage | ✅ Obtained Dec 2024 |
 | Microsoft Office Specialist: Excel | Microsoft | ✅ Obtained Dec 2024 |
 | Machine Learning | College of DuPage | ✅ Obtained Dec 2025 |
-| Data Analytics | College of DuPage | 📅 Expected May 2026 |
-| Database Proficiency | College of DuPage | 📅 Expected May 2026 |
-| Google Data Analytics | Google | 📅 In Progress |
+| Data Analytics | College of DuPage | ✅ Obtained May 2026 |
+| Database Proficiency | College of DuPage | ✅ Obtained May 2026 |
 
 ## 🛠️ Technical Skills
-
 **Languages:** Python, SQL, Bash
 
-**Tools & Platforms:** Excel, Git/GitHub, Linux (Ubuntu), Ollama, Tkinter
+**AI & LLM Tooling:** Claude (Anthropic API & Claude Code), Cowork, OpenClaw, Ollama, prompt engineering, multi-model agentic workflow design
 
-**Domains:** Pharmacovigilance, Clinical Research, Data Analytics, Machine Learning
+**ML & Data:** PyTorch, Machine Learning, Reinforcement Learning, Monte Carlo Tree Search, Tableau, Power BI, Excel
+
+**Tools & Platforms:** Git/GitHub, Linux (Ubuntu 24.04), VS Code, Docker (basic), PostgreSQL, Tkinter
+
+**Domains:** Data Analytics, Machine Learning, Behavioral Science / Research Methods, Pharmacovigilance
 
 ## 📫 Connect With Me
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Cruz_Romero-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/danielcruzromero/)
 [![Email](https://img.shields.io/badge/Email-cruz.daniel01@gmail.com-EA4335?style=flat&logo=gmail)](mailto:cruz.daniel01@gmail.com)
