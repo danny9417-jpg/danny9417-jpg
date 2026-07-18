@@ -11,9 +11,12 @@ Bilingual English/Spanish, dual U.S./El Salvador citizen, currently learning Ger
 - Shipping projects by orchestrating agentic AI (Claude, Claude Code, OpenClaw) on Linux
 - Running local LLMs with Ollama and designing multi-model agentic workflows
 - Deepening my data analytics & ML toolkit (Python, SQL, PyTorch)
-- Learning German (targeting A2 certification by end of 2026)
+- Learning German (targeting A2 certification by end of 2026) — now drilling daily with [Deutscher Trainer](https://github.com/danny9417-jpg/deutscher-trainer), the Anki add-on I shipped for exactly that
 
 ## 🚀 Featured Projects
+
+### [Deutscher Trainer](https://github.com/danny9417-jpg/deutscher-trainer) — v1.0.0
+An **Anki add-on** that turns Rosetta Stone German sessions into well-formed flashcards. I wrote the build specification from my own tutoring history — a 34-concept grammar taxonomy with my documented recurring errors — and directed Claude to build it phase by phase: a **deterministic fact engine** (102k-lemma dictionary compiled to SQLite, rule conjugator, rule-based pronunciation guide) paired with a **local LLM** via Ollama that writes only example sentences and glosses, with every model-asserted fact flagged for human review. Ships with **86 automated tests**, a live regression run over my real course corpus, and self-contained design & usage docs. Released end-to-end from Linux: spec → phased build → test gates → tagged v1.0.0.
 
 ### [Project FORGE](https://github.com/danny9417-jpg/ProjectFORGE)
 An AlphaZero-style reinforcement-learning agent that teaches itself Connect Four through self-play. I directed agentic AI tooling (OpenClaw + Claude) to build it in **PyTorch** — making the architecture calls, running ~100 self-play training cycles on an RTX 5090, and diagnosing a silent CUDA-to-CPU fallback by working through the logs. **After 7,500 self-play games: a 100% win rate vs. random play and 89% vs. a heuristic opponent.** Includes a custom GUI for inspecting how the network's strategy evolves across training.
@@ -41,7 +44,7 @@ A Python/Tkinter desktop app that tests which Ollama models fit entirely in your
 
 **ML & Data:** PyTorch, Machine Learning, Reinforcement Learning, Monte Carlo Tree Search, Tableau, Power BI, Excel
 
-**Tools & Platforms:** Git/GitHub, Linux (Ubuntu 24.04), VS Code, Docker (basic), PostgreSQL, Tkinter
+**Tools & Platforms:** Git/GitHub, Linux (Ubuntu 24.04), VS Code, Docker (basic), PostgreSQL, SQLite, Tkinter, Anki add-on development (PyQt6)
 
 **Domains:** Data Analytics, Machine Learning, Behavioral Science / Research Methods, Pharmacovigilance
 
